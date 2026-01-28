@@ -1,0 +1,20 @@
+{
+    "title": "Neon Tokyo",
+    "date": "2024-02",
+    "category": "Street",
+    "description": "Cyberpunk vibes in the rain. A study of artificial light and urban solitude.",
+    "coverImage": "https://loremflickr.com/800/600/tokyo,night,neon/all?lock=1",
+    "tags": [
+        "city",
+        "night"
+    ],
+    "hidden": false,
+    "externalImages": [
+        "https://loremflickr.com/1920/1080/tokyo,cyberpunk/all?lock=10",
+        "https://loremflickr.com/1080/1440/neon,rain/all?lock=11",
+        "https://loremflickr.com/1080/1440/japan,night/all?lock=12",
+        "https://loremflickr.com/1920/1080/street,tokyo/all?lock=13",
+        "https://loremflickr.com/1080/1440/city,lights/all?lock=14",
+        "https://loremflickr.com/1080/1440/cyberpunk,city/all?lock=15"
+    ]
+}

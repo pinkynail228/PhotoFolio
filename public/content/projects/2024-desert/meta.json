@@ -1,0 +1,20 @@
+{
+    "title": "White Sands",
+    "date": "2024-03",
+    "category": "Nature",
+    "description": "Silence and void. High key photography.",
+    "coverImage": "https://loremflickr.com/800/600/desert,sand/all?lock=3",
+    "tags": [
+        "minimal",
+        "nature"
+    ],
+    "hidden": false,
+    "externalImages": [
+        "https://loremflickr.com/1920/1080/desert,dunes/all?lock=30",
+        "https://loremflickr.com/1080/1440/sand,white/all?lock=31",
+        "https://loremflickr.com/1080/1440/sky,blue/all?lock=32",
+        "https://loremflickr.com/1920/1080/minimalist,landscape/all?lock=33",
+        "https://loremflickr.com/1080/1440/dry,nature/all?lock=34",
+        "https://loremflickr.com/1080/1440/sun,desert/all?lock=35"
+    ]
+}

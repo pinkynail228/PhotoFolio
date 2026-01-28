@@ -1,0 +1,20 @@
+{
+    "title": "Iceland Expedition",
+    "date": "2023-11",
+    "category": "Landscape",
+    "description": "A journey through the black sands and glacial rivers.",
+    "coverImage": "https://loremflickr.com/800/600/iceland,winter/all?lock=2",
+    "tags": [
+        "nature",
+        "ice"
+    ],
+    "hidden": false,
+    "externalImages": [
+        "https://loremflickr.com/1920/1080/iceland,mountain/all?lock=20",
+        "https://loremflickr.com/1080/1440/glacier,ice/all?lock=21",
+        "https://loremflickr.com/1080/1440/volcano,rock/all?lock=22",
+        "https://loremflickr.com/1920/1080/beach,black/all?lock=23",
+        "https://loremflickr.com/1080/1440/waterfall,iceland/all?lock=24",
+        "https://loremflickr.com/1080/1440/fog,moody/all?lock=25"
+    ]
+}
